@@ -1,0 +1,7 @@
+# generated_at,2026-05-22T14:15:19.937525508Z
+category,library,benchmark,iterations,mean_ns_per_op,ops_per_second,checksum
+encode,Fast MAVLink,packV2 ByteBuffer in-place,2000000,86.524,11557450.560,769500000
+encode,Dronefleet protocol,createUnsignedMavlink2Packet prebuilt payload,700000,96.869,10323195.378,167999128
+encode,Dronefleet high-level,MavlinkConnection.send2 reflection serializer,120000,3395.495,294507.852,2276792
+decode,Fast MAVLink,strict parser + CRC + acceptFast field read,1500000,97.728,10232518.438,485078694169068
+decode,Dronefleet high-level,MavlinkConnection.next reflection deserializer,80000,19336.490,51715.693,24702377209584

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>com.chulise</groupId>
+        <artifactId>fast-mavlink-java-parent</artifactId>
+        <version>1.0.2</version>
+    </parent>
+
+    <artifactId>fast-mavlink-common</artifactId>
+    <name>Fast MAVLink Common Dialect</name>
+    <description>Pre-generated MAVLink common.xml message views and dialect.</description>
+    <url>https://github.com/NekoCCN/fast-mavlink-java</url>
+
+    <scm>
+        <connection>scm:git:https://github.com/NekoCCN/fast-mavlink-java.git</connection>
+        <developerConnection>scm:git:git@github.com:NekoCCN/fast-mavlink-java.git</developerConnection>
+        <url>https://github.com/NekoCCN/fast-mavlink-java</url>
+    </scm>
+
+    <dependencies>
+        <dependency>
+            <groupId>com.chulise</groupId>
+            <artifactId>fast-mavlink-core</artifactId>
+            <version>${project.version}</version>
+        </dependency>
+    </dependencies>
+</project>
